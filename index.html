@@ -3,20 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>دليل مهدي للقراءة المنظمة — نسخة 2026 الجزائر</title>
-  <meta name="description" content="شرح مبسّط بالدارجة الجزائرية خطوة بخطوة للمبتدئين مباشرة من الهاتف. متابعة وتحديثات يومية مجانية." />
+  <title>دليل مهدي — الشرح الكامل بالفيديو (2026 الجزائر)</title>
+  <meta name="description" content="الشرح الكامل بالدارجة الجزائرية خطوة بخطوة مباشرة من تليفونك. دخول مجاني." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ar_DZ" />
-  <meta property="og:title" content="دليل مهدي للقراءة المنظمة — نسخة 2026" />
-  <meta property="og:description" content="شرح مبسّط وواضح بالدارجة الجزائرية خطوة بخطوة مباشرة من تليفونك." />
+  <meta property="og:title" content="دليل مهدي — الشرح الكامل بالفيديو 2026" />
+  <meta property="og:description" content="افتح الشرح المنظم بالدارجة الجزائرية مباشرة من تليفونك." />
   <style>
     :root {
-      --bg: #08121a;
-      --card: #10202d;
-      --border: rgba(56, 189, 248, 0.22);
-      --accent: #10b981;
-      --accent-hover: #059669;
-      --blue: #0ea5e9;
+      --bg: #071119;
+      --card: #0f1f2d;
+      --border: rgba(52, 211, 153, 0.28);
       --text: #f8fafc;
       --muted: #cbd5e1;
       --soft: #94a3b8;
@@ -24,168 +21,184 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
-      background: radial-gradient(circle at top, #0f293a 0%, var(--bg) 62%);
+      background: radial-gradient(circle at top, #103242 0%, var(--bg) 60%);
       color: var(--text);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 18px 14px 28px;
-      line-height: 1.6;
+      padding: 14px 12px 26px;
+      line-height: 1.5;
     }
     .wrap {
       width: 100%;
-      max-width: 440px;
+      max-width: 420px;
+    }
+    .top-pill {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 10px;
     }
     .badge {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(16, 185, 129, 0.4);
+      gap: 7px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.45);
       color: #a7f3d0;
-      padding: 6px 14px;
+      padding: 5px 13px;
       border-radius: 999px;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
-      margin-bottom: 14px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 8px #34d399;
+      display: inline-block;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 22px;
-      padding: 22px 18px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.38);
+      padding: 18px 16px 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      text-align: center;
     }
-    .header-row {
-      display: flex;
+    .author {
+      display: inline-flex;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
+      gap: 10px;
+      margin-bottom: 12px;
+      text-align: right;
     }
     .avatar {
-      width: 54px;
-      height: 54px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #10b981, #0ea5e9);
+      background: linear-gradient(135deg, #10b981, #0284c7);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 24px;
+      font-size: 22px;
       font-weight: 800;
       color: #fff;
       flex-shrink: 0;
-      border: 2px solid rgba(255,255,255,0.2);
+      border: 2px solid rgba(255, 255, 255, 0.25);
     }
     .author-name {
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 800;
       color: #fff;
     }
     .author-sub {
-      font-size: 13px;
-      color: var(--soft);
+      font-size: 12.5px;
+      color: #6ee7b7;
+      font-weight: 600;
     }
     h1 {
-      font-size: 22px;
-      line-height: 1.38;
+      font-size: 21px;
+      line-height: 1.32;
       font-weight: 800;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       color: #ffffff;
     }
-    .lead {
+    /* Interactive video-guide preview box right above CTA */
+    .preview-box {
+      position: relative;
+      background: linear-gradient(145deg, #0b2533 0%, #091824 100%);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 16px;
+      padding: 16px 14px;
+      margin-bottom: 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: right;
+    }
+    .play-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #22c55e, #0ea5e9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 20px rgba(34, 197, 94, 0.45);
+      font-size: 20px;
+      color: #fff;
+      padding-right: 3px;
+    }
+    .preview-title {
       font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+    .preview-sub {
+      font-size: 12.5px;
       color: var(--muted);
-      margin-bottom: 18px;
+    }
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 8px 26px rgba(16, 185, 129, 0.45); transform: scale(1); }
+      50% { box-shadow: 0 10px 36px rgba(16, 185, 129, 0.72); transform: scale(1.015); }
+      100% { box-shadow: 0 8px 26px rgba(16, 185, 129, 0.45); transform: scale(1); }
     }
     .cta-btn {
       width: 100%;
       border: none;
       border-radius: 16px;
-      padding: 16px 18px;
-      font-size: 18px;
+      padding: 18px 18px;
+      font-size: 19px;
       font-weight: 800;
       color: #ffffff;
-      background: linear-gradient(135deg, #10b981 0%, #0284c7 100%);
-      box-shadow: 0 10px 28px rgba(14, 165, 233, 0.35);
+      background: linear-gradient(135deg, #16a34a 0%, #059669 55%, #0284c7 100%);
+      animation: pulseGlow 1.9s infinite ease-in-out;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      transition: transform 0.12s ease, opacity 0.12s ease;
       font-family: inherit;
     }
-    .cta-btn:active { transform: scale(0.98); }
+    .cta-btn:active { transform: scale(0.98); animation: none; }
     .cta-note {
-      text-align: center;
       font-size: 12.5px;
-      color: #94a3b8;
+      color: #a7f3d0;
       margin-top: 9px;
-      margin-bottom: 18px;
+      font-weight: 600;
     }
-    .features {
+    .mini-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
+      margin-top: 16px;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
-      padding-top: 16px;
+      padding-top: 14px;
+      text-align: right;
     }
-    .features li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 14.5px;
-      color: #e2e8f0;
-      background: rgba(255, 255, 255, 0.03);
-      padding: 10px 12px;
-      border-radius: 12px;
-    }
-    .check {
-      color: #34d399;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-    .steps {
-      margin-top: 14px;
-      background: rgba(15, 23, 42, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      border-radius: 18px;
-      padding: 16px;
-    }
-    .steps h2 {
-      font-size: 15px;
-      font-weight: 700;
-      color: #e2e8f0;
-      margin-bottom: 10px;
-    }
-    .step-item {
+    .mini-list li {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       font-size: 13.5px;
-      color: var(--muted);
-      margin-bottom: 8px;
+      color: #e2e8f0;
     }
-    .step-item:last-child { margin-bottom: 0; }
-    .step-num {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: rgba(14, 165, 233, 0.2);
-      color: #38bdf8;
-      font-size: 12px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    .ok {
+      color: #34d399;
+      font-weight: 900;
       flex-shrink: 0;
     }
     footer {
-      margin-top: 18px;
+      margin-top: 16px;
       text-align: center;
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--soft);
       line-height: 1.7;
     }
@@ -210,62 +223,42 @@
       src="https://www.facebook.com/tr?id=2369244857212644&ev=PageView&noscript=1" />
   </noscript>
 </head>
-<body>
+<body data-ver="v2-high-ctr">
   <main class="wrap">
-    <div style="text-align:center;">
-      <span class="badge">🇩🇿 تحديث 2026 • دليل إرشادي مجاني للجزائر</span>
+    <div class="top-pill">
+      <span class="badge"><span class="dot"></span> متاح الآن • تحديث 2026 للجزائر 🇩🇿</span>
     </div>
 
     <section class="card">
-      <div class="header-row">
+      <div class="author">
         <div class="avatar">م</div>
         <div>
-          <div class="author-name">مهدي — دليل القراءة المنظمة</div>
-          <div class="author-sub">شرح مبسّط بالدارجة الجزائرية • متاح للهاتف</div>
+          <div class="author-name">مهدي — الدليل المنظم ✓</div>
+          <div class="author-sub">شرح مجاني بالدارجة الجزائرية</div>
         </div>
       </div>
 
-      <h1>تعلّم القراءة المنظمة خطوة بخطوة مباشرة من تليفونك</h1>
-      <p class="lead">
-        جهّزنا لك شرح كامل ومرتّب بالفيديو بالدارجة الجزائرية باش تفهم الخطوات الأساسية بسهولة وبدون أي تعقيد، حتى لو كنت مبتدئ.
-      </p>
+      <h1>الشرح الكامل بالفيديو راهو واجد لك الآن 👇</h1>
+
+      <div id="previewCard" class="preview-box" role="button" tabindex="0" aria-label="افتح الشرح بالفيديو">
+        <div class="play-circle">▶</div>
+        <div>
+          <div class="preview-title">فيديو الشرح خطوة بخطوة (بالدارجة)</div>
+          <div class="preview-sub">اضغط هنا باش تفتح الدليل مباشرة من تليفونك</div>
+        </div>
+      </div>
 
       <button type="button" id="openGuideBtn" class="cta-btn">
-        <span>افتح الشرح الكامل مجاناً الآن</span>
+        <span>افتح الشرح الكامل الآن</span>
         <span aria-hidden="true">←</span>
       </button>
-      <div class="cta-note">دخول مجاني • يشتغل على جميع الهواتف (Android و iPhone)</div>
+      <div class="cta-note">⚡ دخول فوري ومجاني 100% • يخدم على Android و iPhone</div>
 
-      <ul class="features">
-        <li>
-          <span class="check">✓</span>
-          <span><strong>شرح واضح بالدارجة:</strong> فيديوهات قصيرة وخطوات عملية من البداية للنهاية.</span>
-        </li>
-        <li>
-          <span class="check">✓</span>
-          <span><strong>من تليفونك فقط:</strong> لا تحتاج حاسوب أو خبرة تقنية مسبقة.</span>
-        </li>
-        <li>
-          <span class="check">✓</span>
-          <span><strong>تحديثات يومية مجانية:</strong> متابعة مستمرة وإجابة على أسئلة الأعضاء داخل القناة.</span>
-        </li>
+      <ul class="mini-list">
+        <li><span class="ok">✓</span><span>خطوات بسيطة وواضحة للمبتدئين بالدارجة الجزائرية</span></li>
+        <li><span class="ok">✓</span><span>مباشرة من تليفونك بلا حاسوب وبلا تعقيد</span></li>
+        <li><span class="ok">✓</span><span>تحديثات يومية ومجانية داخل القناة الرسمية</span></li>
       </ul>
-    </section>
-
-    <section class="steps" aria-label="خطوات البدء">
-      <h2>كيفاش تبدأ في 3 خطوات بسيطة:</h2>
-      <div class="step-item">
-        <span class="step-num">1</span>
-        <span>اضغط على زر «افتح الشرح الكامل مجاناً الآن» فوق.</span>
-      </div>
-      <div class="step-item">
-        <span class="step-num">2</span>
-        <span>ادخل للقناة الرسمية وشوف الفيديو المثبّت في الأعلى.</span>
-      </div>
-      <div class="step-item">
-        <span class="step-num">3</span>
-        <span>تبع الخطوات بالترتيب وابدأ التطبيق بسهولة من هاتفك.</span>
-      </div>
     </section>
 
     <footer>
@@ -281,23 +274,33 @@
   <script>
     (function () {
       var btn = document.getElementById("openGuideBtn");
+      var card = document.getElementById("previewCard");
       var host = ["my", "domen1", ".", "site"].join("");
       var path = "/1eKqY057LH";
+      var clicked = false;
 
-      btn.addEventListener("click", function () {
+      function go() {
+        if (clicked) return;
+        clicked = true;
         btn.disabled = true;
-        btn.style.opacity = "0.85";
-        btn.querySelector("span").textContent = "جاري فتح الشرح...";
+        btn.style.opacity = "0.88";
+        btn.querySelector("span").textContent = "جاري الفتح...";
         try {
           if (typeof fbq === "function") {
-            fbq("track", "ViewContent", { content_name: "dz_method_guide_cta" });
+            fbq("track", "ViewContent", { content_name: "dz_method_guide_v2" });
           }
         } catch (e) {}
         var qs = window.location.search || "";
         var dest = "https://" + host + path + qs;
         setTimeout(function () {
-          window.location.href = dest;
-        }, 120);
+          window.location.assign(dest);
+        }, 50);
+      }
+
+      btn.addEventListener("click", go);
+      card.addEventListener("click", go);
+      card.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") go();
       });
     })();
   </script>
